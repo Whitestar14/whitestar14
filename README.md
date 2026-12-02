@@ -2,31 +2,36 @@
 <img src="./banner.png" alt="sijibomi banner"/>
 </p>
 
-## hi, i'm sijibomi
+## hi, i'm sijibomi.
 
-frontend stuff, mostly at the interface/design layer. i like tools that do one thing and get out of your way.
+i build things, mostly at the frontend layer. particularly fond of small, thoughtfully designed software that feels good to use and doesn't make a fuss about doing its job.
 
----
+interested in mathematics, ai, programming, philosophy, music, pixel art and writing. i also play the drums and watch an unreasonable amount of anime.
+
+currently studying cs + maths at university.
 
 ## projects
 
 **[supermouse](https://github.com/Whitestar14/supermouse-js)**
-a typescript engine for building custom cursors with physics-based movement, hover detection, now supports a real plugin system and API (`definePlugin`). my magnum opus and what i'm currently iterating on.
+
+a physics-based cursor engine for the web. custom cursor behaviour, movement physics, hover detection, and in v2, a plugin system. probably my most ambitious project, and one i'm currently spending the most time on.
 
 **[prism](https://github.com/Whitestar14/mathlly)**
-a math tool built in vue, PWA-enabled. formerly mathlly.
+
+a math workspace built with vue. designed around making mathematical exploration a little more approachable, with an emphasis on speed and clarity.
 
 **[pane](https://github.com/Whitestar14/pane-app)**
-flip clock, pomodoro, alarm, stopwatch app built with capacitor and react.
 
-*(older projects's archived)*
+a small collection of timekeeping tools (flip clock, pomodoro, alarm, and stopwatch). built with react and capacitor.
 
----
+*some older experiments have been archived.*
 
-## stack
+## tools i work with often
 
-js/ts, occassional rust with tauri. react + vue depending on the project, tailwind, vite. figma for design, inkscape.
+typescript / javascript · vue · react · vite · tailwind css
 
----
+figma · inkscape · occasional rust (tauri)
+
+## links
 
 [site](https://sijibomiio.vercel.app) · [twitter](https://x.com/xijibomi) · [g.dev](https://g.dev/whitestar14studios)
